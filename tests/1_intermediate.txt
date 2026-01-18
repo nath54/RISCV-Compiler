@@ -1,0 +1,3 @@
+FUNCTION Main:
+( print_str; "Hello World !\n" )
+( exit; 0 )

@@ -1,0 +1,20 @@
+FUNCTION Main:
+( init_stack_int; entier1 )
+( init_stack_int; entier2 )
+( init_stack_int; entier3 )
+( print_str; "Ecrivez un entier ?\n" )
+( read_int; entier1 )
+( print_str; "Ecrivez un second entier ?\n" )
+( read_int; entier2 )
+( +; entier3; entier1; entier2 )
+( print_str; "La somme des deux entiers est égale à : " )
+( print; entier3 )
+( -; entier3; entier1; entier2 )
+( if; <; entier3; 0; L1; L2 )
+L1:
+( -; entier3; entier3 )
+L2:
+( print_str; "\nLa distance entre les deux entiers est égale à : " )
+( print; entier3 )
+( print_str; "\n" )
+( exit; 0 )

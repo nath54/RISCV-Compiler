@@ -1,0 +1,7 @@
+prog helloWorld {
+  def Main {
+    Rec: {
+      printstr("Hello World !\n");
+    }
+  }
+}

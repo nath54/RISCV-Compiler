@@ -1,0 +1,19 @@
+prog helloWorld {
+  def Main {
+    Loc: entier1, entier2, entier3
+    Rec: {
+      printstr("Ecrivez un entier ?\n");
+      read(entier1);
+      printstr("Ecrivez un second entier ?\n");
+      read(entier2);
+      entier3 = entier1 + entier2;
+      printstr("La somme des deux entiers est égale à : ");
+      print(entier3);
+      entier3 = entier1 - entier2;
+      entier3 < 0 ? entier3 = -entier3 : ;
+      printstr("\nLa distance entre les deux entiers est égale à : ");
+      print(entier3);
+      printstr("\n);
+    }
+  }
+}

@@ -1,0 +1,32 @@
+prog helloWorld {
+
+  def fonctionA{
+    [ in: N, R, inout: (Rs, N) ],
+    Dom: i in [0..N],
+    Rec: {
+        Rs[i] = R;
+        R % 2 == 0 : R = R / 2 ? R = R * 3 + 1;
+    }
+  }
+
+  def fonctionB{
+    [ in: R ],
+    Rec: {
+        printstr("Voici le résultat : ");
+        print(R);
+        printstr("\n");
+    }
+  }
+
+  def Main {
+    Loc: N, R
+    Rec: {
+      printstr("Ecrivez un entier pour N :\n");
+      read(N);
+      printstr("Ecrivez un entier pour R :\n");
+      read(R);
+      R=fonctionA;
+      fonctionB;
+    }
+  }
+}

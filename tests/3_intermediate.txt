@@ -1,0 +1,36 @@
+FUNCTION fonctionA: (N, R) -> (R)
+(init_stack_int; i; 0)
+L1:
+(if; >; i; N; L2)
+(%; tmp0; R; 2)
+(if; ==; tmp0; 0; L3; L4)
+L3:
+(/; R; R; 2)
+(goto; L5)
+L4:
+(*; R; R; 3)
+(+; R; R; 1)
+L5:
+(+; i; i; 1)
+(goto; L1)
+L2:
+(return; [R])
+
+FUNCTION fonctionB: (R) -> ():
+(print_str; "Voici le résultat : ")
+(print; R)
+(print_str; "\n")
+(return; [])
+
+FUNCTION Main:
+(init_stack_int; N)
+(init_stack_int; R)
+(print_str; "Ecrivez un entier pour N :\n")
+(read_int; N)
+(print_str; "Ecrivez un entier pour R :\n")
+(read_int; R)
+(call; fonctionA; [N, R]; [R])
+(call; fonctionB; [R]; [])
+(free_stack; R)
+(free_stack; N)
+(exit; 0)
