@@ -86,4 +86,4 @@ Un dossier `tests/` contient des exemples de scripts pour valider le compilateur
 
 ## 📄 Documentation
 
-Pour plus de détails sur la syntaxe du langage COREC, la structure du code intermédiaire ou les choix d'implémentation RISC-V, veuillez consulter le rapport : `Rapport_Projet_Compilation_24_25.pdf`.
+Pour plus de détails sur la syntaxe du langage COREC, la structure du code intermédiaire ou les choix d'implémentation RISC-V, veuillez consulter le rapport : [Rapport_Projet_Compilation_24_25.pdf](Rapport_Projet_Compilation_24_25.pdf).
